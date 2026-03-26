@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Stations - EV Charge</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}">
+</head>
+<body class="page page-stations">
+<div id="app"></div>
+<script>
+window.INITIAL_STATIONS = {{ stations|tojson }};
+</script>
+<script src="/static/js/renderers/components.js"></script>
+<script src="/static/js/renderers/stations-full-render.js"></script>
+<script src="/static/js/stations-full.js"></script>
+<script src="/static/js/shared-ai-chatbot.js"></script>
+<script type="module" src="/firebase.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

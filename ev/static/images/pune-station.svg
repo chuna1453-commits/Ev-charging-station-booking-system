@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pune EV Station</title>
+  <desc id="desc">Illustration of an EV charging station in Pune.</desc>
+  <defs>
+    <linearGradient id="puneSky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#puneSky)"/>
+  <circle cx="650" cy="110" r="52" fill="#fff7ae"/>
+  <rect y="360" width="800" height="160" fill="url(#road)"/>
+  <rect x="85" y="185" width="640" height="130" rx="20" fill="#7c2d12"/>
+  <rect x="130" y="115" width="520" height="110" rx="18" fill="#9a3412"/>
+  <rect x="185" y="140" width="100" height="60" rx="10" fill="#ffedd5"/>
+  <rect x="315" y="140" width="100" height="60" rx="10" fill="#ffedd5"/>
+  <rect x="445" y="140" width="100" height="60" rx="10" fill="#ffedd5"/>
+  <rect x="590" y="120" width="75" height="150" rx="16" fill="#1e293b"/>
+  <rect x="605" y="140" width="45" height="45" rx="8" fill="#4ade80"/>
+  <path d="M650 186 C700 200, 705 287, 650 300" fill="none" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="225" cy="320" r="38" fill="#1e293b"/>
+  <circle cx="575" cy="320" r="38" fill="#1e293b"/>
+  <circle cx="225" cy="320" r="18" fill="#cbd5e1"/>
+  <circle cx="575" cy="320" r="18" fill="#cbd5e1"/>
+  <text x="130" y="285" fill="#fff7ed" font-family="Arial, sans-serif" font-size="36" font-weight="700">Pune Charge Point</text>
+  <text x="142" y="105" fill="#7c2d12" font-family="Arial, sans-serif" font-size="26" font-weight="700">Koregaon Park • Pune</text>
+  <text x="330" y="178" fill="#7c2d12" font-family="Arial, sans-serif" font-size="24">Premium Fast Charging</text>
+</svg>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Maharashtra Stations - EV Charge</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}">
+</head>
+<body class="page page-search">
+<div id="app"></div>
+<script>
+    window.APP_CONFIG = Object.assign({}, window.APP_CONFIG, {
+        googleMapsApiKey: "{{ google_maps_api_key | default('', true) | e }}"
+    });
+</script>
+<script src="/static/js/renderers/components.js"></script>
+<script src="/static/js/renderers/search-full-render.js"></script>
+<script src="/static/js/search-full.js"></script>
+<script src="/static/js/shared-ai-chatbot.js"></script>
+<script type="module" src="/firebase.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
